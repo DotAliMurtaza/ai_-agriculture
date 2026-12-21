@@ -1,0 +1,6 @@
+{
+  "name": "VerdantAI Smart Agriculture",
+  "description": "AI Smart Agriculture System featuring vision-based plant scanning, disease detection, AgriBot farming advisor, crop library, and field telemetry dashboard.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
